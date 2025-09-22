@@ -1,0 +1,105 @@
+# Credenciais e arquivos sensíveis
+.env
+*.env
+credentials.txt
+passwords.txt
+config.ini
+
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+debug.log
+
+# Downloads e arquivos temporários
+Downloads/
+GuiasBradesco/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+temp/
+tmp/
+*.tmp
+
+# Cache do Selenium/Playwright
+.pytest_cache/
+test-results/
+playwright-report/
+
+# Cache do Chrome/navegadores
+chrome_debug/
+browser_data/
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Arquivos de backup
+*.bak
+*.backup
+backup.txt
+
+# Relatórios e outputs
+relatorios/
+*.html
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Dados sensíveis específicos do projeto
+Terapeutas_ativos_*.xlsx
+planilhas/
+dados_pacientes/
